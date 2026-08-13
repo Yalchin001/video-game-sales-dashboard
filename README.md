@@ -4,6 +4,10 @@ I completed this project as the Power BI final task of my Data Analytics trainin
 
 After completing the required sections, I extended the report with four regional analysis pages and six custom tooltip pages.
 
+## Dataset note
+
+This project uses a training dataset provided for the final task. It is not presented as an official or up-to-date source of video game market data. The sales values are analyzed according to the structure and scale supplied in the file and are used only to demonstrate data cleaning, DAX calculations, analysis, and dashboard design.
+
 ## How I prepared the data
 
 I used Power Query to review and prepare the dataset before building the report.
@@ -26,7 +30,7 @@ I created the following calculations for the report:
 * Regional sales measures for North America, Europe, Japan, and other regions
 * `Game Count`
 * `Average Sales` using `DIVIDE`
-* A calculated column that classifies sales above 50 as `High` and the remaining values as `Low`
+* A calculated column that classifies total sales above 50 as `High` and the remaining values as `Low`
 
 I also created filtered calculations for specific questions, including sales by genre, year, and region, as well as the difference between North American and European sales.
 
@@ -62,7 +66,7 @@ I added separate pages for:
 
 Each regional page compares total and average sales by genre, publisher, and year. I also created six tooltip pages to provide additional information when hovering over selected visuals.
 
-## Main findings
+## Findings within this dataset
 
 * North America had the highest total sales among the analyzed regions
 * Action games recorded the highest sales by genre
@@ -88,6 +92,16 @@ Each regional page compares total and average sales by genre, publisher, and yea
 
 ![Regional analysis](./Screenshots/03-regional-analysis.png)
 
+
 ## Tools used
 
-Power BI Desktop, Power Query, DAX, and Excel
+* Power BI Desktop
+* Power Query
+* DAX
+* Excel
+
+---
+
+This project gave me practical experience in cleaning and validating training data, creating DAX calculations, designing interactive report pages, and analyzing video game sales from different regional perspectives.
+
+**Yalchin Hasanov**
